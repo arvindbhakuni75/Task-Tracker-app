@@ -1,0 +1,9 @@
+.toolbar-btn {
+  @apply flex items-center gap-1.5 px-3 py-1.5
+  text-xs font-medium rounded-lg
+  border border-zinc-700
+  bg-zinc-800 text-zinc-200
+  hover:bg-zinc-900
+  disabled:opacity-40 disabled:cursor-not-allowed
+  transition;
+}
